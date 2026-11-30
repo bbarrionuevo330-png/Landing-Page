@@ -1,0 +1,69 @@
+body{
+  background: #f4f7f4;
+  font-family: sans-serif;
+}
+.navbar{
+  background: #fff;
+  border-bottom: 1px solid #dbead7;
+  height: 60px;
+}
+.navbar-brand{ 
+  color: #1a3c1a;
+  letter-spacing: 1px;
+}
+
+/* SECCION 1 */
+.seccion-1{
+  background: #d6e8d3;
+  padding: 80px 20px;
+  text-align: center;
+}
+.seccion-1 h1{
+  font-size: 28px;
+  font-weight: 700;
+  color: #1e3a1e;
+}
+.seccion-1 .btn{
+  background: #1e3a1e;
+  color: white;
+  border-radius: 6px;
+  padding: 8px 32px;
+}
+
+/* SECCION 2 */
+.seccion-2{
+  padding: 40px 0;
+  background: #fff;
+}
+.box{
+  background: #c8e6c2;
+  border-radius: 8px;
+  padding: 30px;
+  text-align: center;
+  font-weight: 600;
+  color: #1e3a1e;
+}
+
+/* SECCION 3 */
+.seccion-3{ 
+  padding: 40px 0;
+  background: #fff;
+}
+.card{
+  border: 1px solid #e0e0e0 !important;
+  border-radius: 8px !important;
+}
+.img{
+  background: #6fbf73;
+  height: 150px;
+  border-radius: 8px 8px 0 0;
+}
+
+/* FOOTER */
+footer{
+  background: #1e3a1e;
+  color: #c8e6c2;
+  text-align: center;
+  padding: 18px;
+  margin-top: 40px;
+} 
