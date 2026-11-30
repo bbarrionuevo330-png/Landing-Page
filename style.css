@@ -63,10 +63,9 @@ footer{
   margin-top: 40px;
 } 
 
-/* IMAGENES DE LAS CARDS - ESTO ES LO QUE FALTABA */
 .img{
-  height: 150px; /* acá cambiás el alto que quieras */
-  overflow: hidden; /* para que la imagen no se salga del cuadro */
+  height: 150px;
+  overflow: hidden;
   border-radius: 8px 8px 0 0;
   background: #6fbf73;
 }
@@ -74,7 +73,7 @@ footer{
 .img img{
   width: 100%;
   height: 100%;
-  object-fit: cover; /* que llene el cuadro sin deformarse */
+  object-fit: cover;
   object-position: center;
   display: block;
 }
