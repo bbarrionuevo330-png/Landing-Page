@@ -53,11 +53,6 @@ body{
   border: 1px solid #e0e0e0 !important;
   border-radius: 8px !important;
 }
-.img{
-  background: #6fbf73;
-  height: 150px;
-  border-radius: 8px 8px 0 0;
-}
 
 /* FOOTER */
 footer{
@@ -67,3 +62,19 @@ footer{
   padding: 18px;
   margin-top: 40px;
 } 
+
+/* IMAGENES DE LAS CARDS - ESTO ES LO QUE FALTABA */
+.img{
+  height: 150px; /* acá cambiás el alto que quieras */
+  overflow: hidden; /* para que la imagen no se salga del cuadro */
+  border-radius: 8px 8px 0 0;
+  background: #6fbf73;
+}
+
+.img img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* que llene el cuadro sin deformarse */
+  object-position: center;
+  display: block;
+}
